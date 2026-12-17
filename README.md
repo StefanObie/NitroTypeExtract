@@ -1,5 +1,9 @@
 # Nitro Type Race Logs Extraction
 
+> **This project has been replaced (December 2026).** The live dashboard is at **<https://tik.stickholzer.co.za>** and updates itself. A browser script now collects the races through Nitro Type's own race log API, SQLite stores them, and Plotly draws the charts.
+>
+> The UiPath robot, CSV and Power BI report below are kept as they were and are no longer updated. How the API works is in [issue #3](https://github.com/StefanObie/NitroTypeExtract/issues/3).
+
 
 ```
 Exporting race logs is only for gold members!
